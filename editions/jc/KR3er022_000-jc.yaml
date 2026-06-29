@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3er022/jc/v1/juan/0
+seq: 0
+front:
+  text: 序先君子體素康健不輕餌藥然究心方症手集諸書質之當代明於指下者參之古昔傳流以備檢閱蓋勞己為人即東坡云病者得藥吾為體輕耳我先人利濟為懷率多類此棄世浚架上遺書百不存一手澤之留僅此編耳餘歧黃未按緣身弱善病世醫莫喻因按症檢方服之頗效噫我先人究心於此者深矣恐久而零落因付梨棗以公諸世析類分門尋檢至易旅邸道途束裝甚便或博雅者鑑留參討爾乾隆丙子暮春之初古歙豐南吳邁書於溪香書屋
+  hash: sha256:2aa42b72fb7c995ca8222903c97132057b7c46b536fea29c930fadc388ce850a
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3er022_jc_000-d2.h1s1}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 方症會要
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3er022.xml
+hash: sha256:644d96ffec87bcc9e3643fee4e5ef5e1d8af9bbb357edf32dd08388d49c2587e
