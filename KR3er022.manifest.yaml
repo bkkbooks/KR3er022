@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3er022_000.yaml, hash: 'sha256:67912565ccd84b0573201855795b3b9e59aab80c42ccaca277850fab6ec08cd7'}
+  - {seq: 0, filename: KR3er022_000.yaml, hash: 'sha256:a60f926453099fc184be426a1ca927702181ce835d8bb92547706e71ec09b0ff'}
   - {seq: 1, filename: KR3er022_001.yaml, hash: 'sha256:e539294f0733bea08930e39225ddcc6c5a7b47a0b456690bcf5054cb59d5cb93'}
   - {seq: 2, filename: KR3er022_002.yaml, hash: 'sha256:40754f4e26a0ed15b3eee2f02c93d801aa61a3c3cc89b955994a64346439a660'}
   - {seq: 3, filename: KR3er022_003.yaml, hash: 'sha256:25d4f54996a955fa338d8673d6b84c4d99d04b0eeccf65433db84299941cb48c'}
   - {seq: 4, filename: KR3er022_004.yaml, hash: 'sha256:048210c6ca490b87b5f266fcf6a7f91c8384901d792c088bc9910212009471c9'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3er022_000.markers.yaml, hash: 'sha256:a2f991a387ea73ab80fb552dcfa123c42c97a0402b42e57ec4b233ccb9b4d03b'}
+  - {seq: 0, role: markers, filename: assets/KR3er022_000.markers.yaml, hash: 'sha256:a04dc8f043b36bab64b839822519bbd03fe26027d07b5ea69dcc6bccc03bac51'}
   - {seq: 1, role: markers, filename: assets/KR3er022_001.markers.yaml, hash: 'sha256:48e3ed2379f0ddff70b8fde3ea9a036ba07c170f4e9f6251ebc20f8a726d1369'}
   - {seq: 2, role: markers, filename: assets/KR3er022_002.markers.yaml, hash: 'sha256:5b76533b4bda25ef55e88cf5cc4622ee8277e74d551958f6f7d5c588fb235176'}
   - {seq: 3, role: markers, filename: assets/KR3er022_003.markers.yaml, hash: 'sha256:db9e56889e1c3ce40be38a4ea119718e87904904733f13ce9c5c9e78d11d3a2c'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3er022_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 180
   label: 序
@@ -7059,7 +7059,7 @@ table_of_contents:
   label: 治盜汗方
   type: section
   level: 3
-hash: sha256:df1a2034515715d59924ccb66b16991b5257aa406d0a322ac54c3ce66e8e122b
+hash: sha256:ef3e430e90f51964291e44939f83b34bd881ec8f727723ab957a83998eca83ff
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
